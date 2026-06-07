@@ -1,0 +1,27 @@
+# ─── Dependencies ───────────────────────────────────────────
+node_modules/
+
+# ─── Source material (large reference files kept local, not in git) ───
+**/_source/
+*.pdf
+
+# ─── Obsidian local/session state (keep app.json, graph.json, community-plugins.json) ───
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+
+# ─── Smart Connections plugin embeddings cache ───
+.smart-env/
+
+# ─── Scratch / OS noise ───
+Untitled.base
+.DS_Store
+.trash/
+*.tmp
+
+# yt-dlp standalone binary for the youtube skill (re-downloadable)
+.claude/skills/youtube/ytdlp
+
+# Python bytecode cache
+__pycache__/
+*.pyc
