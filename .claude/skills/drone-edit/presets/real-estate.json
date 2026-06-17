@@ -1,0 +1,35 @@
+{
+  "_comment": "Default real-estate grade: natural-pop, reverse-engineered from Nolan's well-edited SkyWyo hero reference (2026-06-09). The look is RICH COLOR + DEEP BLACKS, not warmth: ~1.6x saturation, a true black point, a strong highlight roll-off to tame bright/hazy sky, slightly cool, and a touch darker/denser than raw. Targets measured from the reference: saturation ~75, black point ~8, white ~233, warmth (R-B) ~-9, luma ~100. Every value tunable.",
+  "exposure": {
+    "auto": true,
+    "target_luma": 106,
+    "gamma_lo": 0.85,
+    "gamma_hi": 1.06
+  },
+  "white_balance": {
+    "auto": true,
+    "strength": 0.7,
+    "clamp_lo": 0.82,
+    "clamp_hi": 1.20
+  },
+  "contrast": 1.06,
+  "saturation": 1.6,
+  "curves_all": "0/0 0.10/0.05 0.78/0.82 1/0.92",
+  "selectivecolor": {
+    "_note": "Light touch - global saturation does most of the work. Enrich greens a hair, keep brick honest.",
+    "greens": "0 0 0.04 0.04"
+  },
+  "split_tone": { "rs": -0.02, "bs": 0.04, "bh": 0.01 },
+  "sky_recovery": {
+    "auto": true,
+    "blown_threshold": 0.06,
+    "blue_curve": "0/0 0.6/0.54 1/0.88",
+    "white_darken": 0.08
+  },
+  "color_temperature": 0,
+  "unsharp": "5:5:0.6:5:5:0.0",
+  "lut": "",
+  "_lut_note": "Optional .cube path for a baked look. Empty = off.",
+  "flythrough": { "target_seconds": 45, "min_segment": 3, "max_segment": 8 },
+  "stills": { "default_count": 8, "jpeg_quality": 2 }
+}

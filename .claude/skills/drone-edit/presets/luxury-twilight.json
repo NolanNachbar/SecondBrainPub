@@ -1,0 +1,21 @@
+{
+  "_comment": "Luxury / golden-hour / twilight. Rich and moody: warm highlights, cool shadows (tasteful teal-orange), deep contrast, glowing window lights. Darker target. Shoot at dusk. Values tunable.",
+  "exposure": { "auto": true, "target_luma": 106, "gamma_lo": 0.82, "gamma_hi": 1.10 },
+  "white_balance": { "auto": true, "strength": 0.5, "clamp_lo": 0.85, "clamp_hi": 1.18 },
+  "contrast": 1.20,
+  "saturation": 1.24,
+  "curves_all": "0/0 0.16/0.09 0.84/0.90 1/1",
+  "selectivecolor": {
+    "reds": "0 0 0.06 0",
+    "yellows": "0 0 0.08 0",
+    "blues": "0.10 0 -0.04 0.10",
+    "greens": "0 0 0.04 0.07"
+  },
+  "sky_recovery": { "auto": true, "blown_threshold": 0.05, "blue_curve": "0/0 0.58/0.50 1/0.84", "white_darken": 0.12 },
+  "split_tone": { "rs": -0.04, "bs": 0.06, "rh": 0.06, "bh": -0.05 },
+  "unsharp": "5:5:0.9:5:5:0.0",
+  "color_temperature": 0,
+  "lut": "",
+  "flythrough": { "target_seconds": 45, "min_segment": 3, "max_segment": 8 },
+  "stills": { "default_count": 8, "jpeg_quality": 2 }
+}

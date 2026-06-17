@@ -1,0 +1,21 @@
+{
+  "_comment": "Commercial / glass / mixed-use. Neutral-cool, controlled, crisp. Deep contrast and clean color but restrained saturation; tame hot speculars on glass. Values tunable.",
+  "exposure": { "auto": true, "target_luma": 113, "gamma_lo": 0.84, "gamma_hi": 1.06 },
+  "white_balance": { "auto": true, "strength": 0.85, "clamp_lo": 0.82, "clamp_hi": 1.16 },
+  "contrast": 1.18,
+  "saturation": 1.14,
+  "curves_all": "0/0 0.16/0.09 0.85/0.91 1/1",
+  "selectivecolor": {
+    "cyans": "0.08 0 0 0.08",
+    "blues": "0.12 0 0 0.12",
+    "whites": "0.02 0 0 0.06",
+    "greens": "0 0 0.04 0.07"
+  },
+  "sky_recovery": { "auto": true, "blown_threshold": 0.04, "blue_curve": "0/0 0.6/0.52 1/0.85", "white_darken": 0.16 },
+  "split_tone": { "bs": 0.03 },
+  "unsharp": "5:5:1.1:5:5:0.0",
+  "color_temperature": 0,
+  "lut": "",
+  "flythrough": { "target_seconds": 45, "min_segment": 3, "max_segment": 8 },
+  "stills": { "default_count": 8, "jpeg_quality": 2 }
+}

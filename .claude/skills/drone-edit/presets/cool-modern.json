@@ -1,0 +1,21 @@
+{
+  "_comment": "Modern / white / gray contemporary. Coolest and crispest: deep contrast, cool shadows, restrained saturation, clean whites. Architectural. Values tunable.",
+  "exposure": { "auto": true, "target_luma": 112, "gamma_lo": 0.84, "gamma_hi": 1.06 },
+  "white_balance": { "auto": true, "strength": 0.8, "clamp_lo": 0.82, "clamp_hi": 1.18 },
+  "contrast": 1.20,
+  "saturation": 1.18,
+  "curves_all": "0/0 0.15/0.08 0.85/0.91 1/1",
+  "selectivecolor": {
+    "blues": "0.14 0 0 0.16",
+    "cyans": "0.10 0 0 0.10",
+    "greens": "0 0 0.04 0.08",
+    "neutrals": "0.02 0 -0.02 0"
+  },
+  "sky_recovery": { "auto": true, "blown_threshold": 0.04, "blue_curve": "0/0 0.6/0.52 1/0.85", "white_darken": 0.14 },
+  "split_tone": { "bs": 0.05, "rh": -0.03 },
+  "unsharp": "5:5:1.1:5:5:0.0",
+  "color_temperature": 0,
+  "lut": "",
+  "flythrough": { "target_seconds": 45, "min_segment": 3, "max_segment": 8 },
+  "stills": { "default_count": 8, "jpeg_quality": 2 }
+}

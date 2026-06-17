@@ -1,0 +1,21 @@
+{
+  "_comment": "Ranch / log / farmhouse / land. Earthy and rich but textured - depth without gloss. Warm, natural greens, deep shadows that keep wood/stone grain. Values tunable.",
+  "exposure": { "auto": true, "target_luma": 116, "gamma_lo": 0.86, "gamma_hi": 1.10 },
+  "white_balance": { "auto": true, "strength": 0.6, "clamp_lo": 0.85, "clamp_hi": 1.18 },
+  "contrast": 1.14,
+  "saturation": 1.18,
+  "curves_all": "0/0 0.17/0.11 0.83/0.88 1/1",
+  "selectivecolor": {
+    "reds": "0 0 0.06 0",
+    "yellows": "0 0 0.08 0.02",
+    "greens": "0 0 0.06 0.05",
+    "blues": "0.10 0 0 0.09"
+  },
+  "sky_recovery": { "auto": true, "blown_threshold": 0.06, "blue_curve": "0/0 0.64/0.57 1/0.88", "white_darken": 0.08 },
+  "split_tone": { "rh": 0.04 },
+  "unsharp": "5:5:0.8:5:5:0.0",
+  "color_temperature": 0,
+  "lut": "",
+  "flythrough": { "target_seconds": 45, "min_segment": 3, "max_segment": 8 },
+  "stills": { "default_count": 8, "jpeg_quality": 2 }
+}

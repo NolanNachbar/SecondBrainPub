@@ -1,0 +1,21 @@
+{
+  "_comment": "Warm traditional / brick / Craftsman. Punchy but warm: glowing brick reds and wood, warm highlights, still deep contrast (not washed). Values tunable.",
+  "exposure": { "auto": true, "target_luma": 116, "gamma_lo": 0.86, "gamma_hi": 1.10 },
+  "white_balance": { "auto": true, "strength": 0.6, "clamp_lo": 0.85, "clamp_hi": 1.18 },
+  "contrast": 1.16,
+  "saturation": 1.24,
+  "curves_all": "0/0 0.17/0.10 0.83/0.89 1/1",
+  "selectivecolor": {
+    "reds": "0 0 0.08 0",
+    "yellows": "0 0 0.10 0",
+    "blues": "0.10 0 0 0.10",
+    "greens": "0 0 0.05 0.06"
+  },
+  "sky_recovery": { "auto": true, "blown_threshold": 0.05, "blue_curve": "0/0 0.63/0.56 1/0.87", "white_darken": 0.10 },
+  "split_tone": { "rh": 0.05, "bh": -0.04 },
+  "unsharp": "5:5:0.9:5:5:0.0",
+  "color_temperature": 0,
+  "lut": "",
+  "flythrough": { "target_seconds": 45, "min_segment": 3, "max_segment": 8 },
+  "stills": { "default_count": 8, "jpeg_quality": 2 }
+}
